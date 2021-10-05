@@ -1,11 +1,10 @@
-
 <!-- BEGIN DOCS -->
 # Module Location
 To use this module in your Terraform, use the below source value.
 
 ```hcl
 module "my_terraform-aws-vpc" {
-  source = "s3::https://forto-terrform-modules-demo.s3.eu-west-1.amazonaws.com/terraform-aws-vpc-1.0.0.zip"
+  source = "s3::https://forto-terrform-modules-demo.s3.eu-west-1.amazonaws.com/terraform-aws-vpc-1.1.0.zip"
 
   # also any inputs for the module (see below)
 }
@@ -192,6 +191,7 @@ No modules.
 | <a name="input_enable_nat_gateway"></a> [enable\_nat\_gateway](#input\_enable\_nat\_gateway) | Should be true if you want to provision NAT Gateways for each of your private networks | `bool` | `false` | no |
 | <a name="input_enable_public_redshift"></a> [enable\_public\_redshift](#input\_enable\_public\_redshift) | Controls if redshift should have public routing table | `bool` | `false` | no |
 | <a name="input_enable_vpn_gateway"></a> [enable\_vpn\_gateway](#input\_enable\_vpn\_gateway) | Should be true if you want to create a new VPN Gateway resource and attach it to the VPC | `bool` | `false` | no |
+| <a name="input_example_variable"></a> [example\_variable](#input\_example\_variable) | An example variable to showcase the module release process | `bool` | `true` | no |
 | <a name="input_external_nat_ip_ids"></a> [external\_nat\_ip\_ids](#input\_external\_nat\_ip\_ids) | List of EIP IDs to be assigned to the NAT Gateways (used in combination with reuse\_nat\_ips) | `list(string)` | `[]` | no |
 | <a name="input_external_nat_ips"></a> [external\_nat\_ips](#input\_external\_nat\_ips) | List of EIPs to be used for `nat_public_ips` output (used in combination with reuse\_nat\_ips and external\_nat\_ip\_ids) | `list(string)` | `[]` | no |
 | <a name="input_flow_log_cloudwatch_iam_role_arn"></a> [flow\_log\_cloudwatch\_iam\_role\_arn](#input\_flow\_log\_cloudwatch\_iam\_role\_arn) | The ARN for the IAM role that's used to post flow logs to a CloudWatch Logs log group. When flow\_log\_destination\_arn is set to ARN of Cloudwatch Logs, this argument needs to be provided. | `string` | `""` | no |
@@ -400,6 +400,14 @@ No modules.
 
 # Changelog
 <!-- CHANGELOG MARKER -->
+## 1.1.0 (2021-10-05)
+* PR [#6](https://github.com/freight-hub/terraform-modules-demo/pull/6) - Add  variable to showcase a minor release
+
+
+```
+Added "example_variable" var
+```
+
 ## 1.0.0 (2021-10-05)
 * PR [#4](https://github.com/freight-hub/terraform-modules-demo/pull/4) - Whitespace change to trigger release after fixing some CI/CD config issues
 
@@ -408,4 +416,3 @@ No modules.
 Initial release of module.
 Copied form https://github.com/terraform-aws-modules/terraform-aws-vpc
 ```
-
