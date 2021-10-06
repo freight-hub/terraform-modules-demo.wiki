@@ -1,3 +1,10 @@
+<!--
+Replace this comment with an introduction about the module!
+Text and markdown up here will be preserved over time,
+while the rest of the wiki page is generated from the release process.
+-->
+
+<!-- WARNING: Sections below this comment will be replaced and/or added to automatically. -->
 
 <!-- BEGIN DOCS -->
 # Module Location
